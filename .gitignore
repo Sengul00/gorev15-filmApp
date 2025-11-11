@@ -22,3 +22,12 @@ android
 
 # Temporary files created by Metro to check the health of the file watcher
 .metro-health-check*
+
+
+# Firebase API anahtarlarımı gizle
+firebaseConfig.ts
+
+# Gereksiz ve büyük dosyalar
+/node_modules
+/.expo
+/web-build
